@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AutoTask</string>
+    <string name="soporte_tecnico">Soporte Técnico</string>
+    <string name="inicia_sesion_como_usuario">Inicia sesión como Usuario</string>
+    <string name="selecciona_tu_rol">Selecciona tu Rol</string>
+    <string name="usuario">Usuario</string>
+    <string name="correo_electronico">Correo Electrónico</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="entrar">ENTRAR</string>
+</resources>
